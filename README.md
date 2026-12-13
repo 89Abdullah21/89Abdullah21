@@ -65,7 +65,7 @@ I'm a Software Engineering student at **IMSciences, Peshawar**, and I like turni
 
 **Web**
 
-<p><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS" /></p>
+<p><img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS" /></p>
 
 **Backend, languages and tools**
 
