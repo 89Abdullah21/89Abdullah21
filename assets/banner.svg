@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Abdullah Afridi: AI Builder, Web Developer, Automation">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#f3f1ea" stroke-opacity=".045"/>
+    </pattern>
+    <radialGradient id="glow" cx="82%" cy="45%" r="50%">
+      <stop offset="0" stop-color="#ff3b1d" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#ff3b1d" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="340" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+    .mono{font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace}
+    .flow{stroke:#ff3b1d;stroke-width:2.5;fill:none;stroke-dasharray:7 9;animation:flow 1.2s linear infinite}
+    .dot{animation:pulse 2s ease-in-out infinite}
+    @keyframes flow{to{stroke-dashoffset:-32}}
+    @keyframes pulse{50%{opacity:.25}}
+    @media (prefers-reduced-motion:reduce){.flow,.dot{animation:none}}
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="#08080a"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <rect width="1200" height="340" fill="url(#glow)"/>
+    <rect width="1200" height="5" fill="#ff3b1d"/>
+
+    <circle class="dot" cx="66" cy="77" r="6" fill="#ff3b1d"/>
+    <text class="sans" x="86" y="83" font-size="17" font-weight="600" letter-spacing="3" fill="#a3a199">PESHAWAR, PAKISTAN</text>
+    <text class="sans" x="58" y="172" font-size="76" font-weight="800" fill="#f3f1ea" textLength="650" lengthAdjust="spacingAndGlyphs">ABDULLAH AFRIDI</text>
+    <text class="sans" x="60" y="222" font-size="25" font-weight="600" fill="#ff6a3d">AI Builder  /  Web Developer  /  Automation</text>
+    <text class="sans" x="60" y="270" font-size="20" fill="#b9b7ae">Building AI-powered applications and modern web experiences.</text>
+
+    <path class="flow" d="M882 96 C950 96 930 170 985 170"/>
+    <path class="flow" d="M882 244 C950 244 930 170 985 170"/>
+    <g class="mono" font-size="19" font-weight="600" fill="#f3f1ea" text-anchor="middle">
+      <rect x="772" y="68" width="110" height="56" rx="12" fill="#17171b" stroke="#f3f1ea" stroke-opacity=".25"/>
+      <text x="827" y="102">idea</text>
+      <rect x="772" y="216" width="110" height="56" rx="12" fill="#17171b" stroke="#f3f1ea" stroke-opacity=".25"/>
+      <text x="827" y="250">AI</text>
+      <rect x="985" y="136" width="150" height="68" rx="14" fill="#ff3b1d"/>
+      <text x="1060" y="177" font-size="21" font-weight="700" fill="#08080a">product</text>
+    </g>
+  </g>
+</svg>
