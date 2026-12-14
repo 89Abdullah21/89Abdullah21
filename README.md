@@ -69,7 +69,7 @@ I'm a Software Engineering student at **IMSciences, Peshawar**, and I like turni
 
 **Backend, languages and tools**
 
-<p><img src="https://skillicons.dev/icons?i=supabase,mysql,cpp,git,github,vercel,vscode,figma" alt="Supabase, MySQL, C++, Git, GitHub, Vercel, VS Code, Figma" /></p>
+<p><img src="https://skillicons.dev/icons?i=supabase,mysql,cpp,git,github,vercel,vscode,figma" alt="Supabase, MySQL, C++, Git, GitHub, Vercel, VS Code" /></p>
 
 **AI and automation**
 
