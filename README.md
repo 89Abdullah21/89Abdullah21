@@ -27,7 +27,7 @@ I'm a Software Engineering student at **IMSciences, Peshawar**, and I like turni
       <h3>🧱 Blocksmith</h3>
       <p>Save reusable frontend blocks, remix the community's, and assemble full landing pages in a visual builder. Exports clean HTML.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Supabase</code></p>
-      <p><a href="https://blocksmith-orcin.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/89Abdullah21/blocksmith">Code</a></p>
+      <p><a href="https://abdullah-afridi.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/89Abdullah21/blocksmith">Code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🎬 AI Hunar</h3>
@@ -41,7 +41,7 @@ I'm a Software Engineering student at **IMSciences, Peshawar**, and I like turni
       <h3>⌨️ TypeShift</h3>
       <p>A minimalist typing speed test inspired by Monkeytype, with time and word modes, WPM charts and saved personal bests.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
-      <p><a href="https://english-typing-test-gray.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/89Abdullah21/english-typing-test">Code</a></p>
+      <p><a href="https://englishtyping-test.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/89Abdullah21/english-typing-test">Code</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>📍 Smart Attendance</h3>
