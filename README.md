@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://personal-portfolio-sigma-seven-55.vercel.app/">
+  <a href="https://abdullah-afridi.vercel.app">
     <img src="./assets/banner.svg" width="100%" alt="Abdullah Afridi: AI Builder, Web Developer, Automation" />
   </a>
 </p>
