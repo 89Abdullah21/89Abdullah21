@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://personal-portfolio-sigma-seven-55.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ff3b1d?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://abdullah-afridi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ff3b1d?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/abdullah-afridi8/"><img src="https://img.shields.io/badge/LinkedIn-17171b?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:abdullahafridi296@gmail.com"><img src="https://img.shields.io/badge/Email-17171b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
