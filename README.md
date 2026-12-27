@@ -50,14 +50,71 @@ I'm a Software Engineering student at **IMSciences, Peshawar**, and I like turni
       <p><a href="https://smart-attendance-management-system-peach-eight.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/89Abdullah21/Smart-Attendance-Management-System">Code</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🪄 me-maker</h3>
+      <p>Builds a portfolio from the accounts you connect, such as GitHub, LinkedIn and your blog, then drafts an article when you do something worth telling. Every claim links back to its source.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Postgres</code> <code>Vercel AI SDK</code></p>
+      <p><a href="https://me-maker.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/89Abdullah21/me-maker">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✨ AI Prompt Enhancer</h3>
+      <p>A Chrome extension that turns a rough idea into a clear, structured prompt, right inside ChatGPT, Claude, Gemini and 13 other AI chats.</p>
+      <p><code>TypeScript</code> <code>React</code> <code>Next.js</code> <code>Gemini API</code></p>
+      <p><a href="https://github.com/89Abdullah21/prompter"><b>Code</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>♟️ Chaos Chess</h3>
+      <p>Chess with secret queens, sleeper agents, hidden mines and a shrinking board. Play the computer, a friend online or a four-player free-for-all.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>WebRTC</code></p>
+      <p><a href="https://chaos-chess-ten.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/89Abdullah21/Chaos-Chess">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📦 StockSync</h3>
+      <p>An inventory system for small shops, built from my requirements engineering coursework: stock-in and stock-out, low-stock alerts, history and reports across three user roles.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>PostgreSQL</code></p>
+      <p><a href="https://syncstocks.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/89Abdullah21/StockSync">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🕒 Digital Clock</h3>
+      <p>Four time tools that run entirely in the browser: a digital clock, a flip clock, a timer with a stopwatch, and a world clock covering 148 cities.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+      <p><a href="https://worlddigitalclock.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/89Abdullah21/digital-clock">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 Personal Portfolio</h3>
+      <p>My portfolio site: one static page generated from a single content file, with a WebGL gradient, scroll animations and a filterable project gallery.</p>
+      <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>WebGL</code></p>
+      <p><a href="https://abdullah-afridi.vercel.app"><b>Live site</b></a> · <a href="https://github.com/89Abdullah21/personal-portfolio">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📐 Planning Engineer Portfolio</h3>
+      <p>A one-page portfolio for a planning engineer, with the career timeline drawn as a Gantt chart. All content comes from one typed data file.</p>
+      <p><code>Astro</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+      <p><a href="https://abuzar-pe.vercel.app"><b>Live site</b></a> · <a href="https://github.com/89Abdullah21/abuzar-portfolio">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 JavaScript Practice</h3>
+      <p>40+ hands-on lessons, from strings and array methods to the DOM, promises and the Fetch API, ending in a Spotify clone.</p>
+      <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code></p>
+      <p><a href="https://github.com/89Abdullah21/JavaScript-Practice"><b>Code</b></a></p>
+    </td>
+  </tr>
 </table>
 
 <details>
-  <summary><b>More academic work</b></summary>
+  <summary><b>More academic work and practice</b></summary>
   <br />
 
-- **StockSync:** requirements engineering for a small-business inventory system, covering stock tracking, alerts, transactions and reports across three user roles.
 - **Document Content Search:** keyword and phrase search across TXT and DOCX files with document previews, built with functional programming concepts.
+- **Data Structures in C++:** arrays, linked lists, stacks, queues, recursion, searching, sorting, binary trees and heaps from my 3rd semester. Code: [DS-3rd](https://github.com/89Abdullah21/DS-3rd) · [DS-3rd-Final](https://github.com/89Abdullah21/DS-3rd-Final) · [Data-Structure-3rd](https://github.com/89Abdullah21/Data-Structure-3rd)
+- **Python Practice:** notebooks covering the basics, OOP, file handling and Excel automation. Code: [python-practice](https://github.com/89Abdullah21/python-practice) · [AI-and-Data-Science-4th](https://github.com/89Abdullah21/AI-and-Data-Science-4th)
 
 </details>
 
