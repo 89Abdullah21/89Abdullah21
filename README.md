@@ -52,7 +52,7 @@ I'm a Software Engineering student at **IMSciences, Peshawar**, and I like turni
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🪄 me-maker</h3>
+      <h3>📝 me-maker</h3>
       <p>Builds a portfolio from the accounts you connect, such as GitHub, LinkedIn and your blog, then drafts an article when you do something worth telling. Every claim links back to its source.</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Postgres</code> <code>Vercel AI SDK</code></p>
       <p><a href="https://me-maker.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/89Abdullah21/me-maker">Code</a></p>
