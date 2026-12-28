@@ -140,7 +140,7 @@ I'm a Software Engineering student at **IMSciences, Peshawar**, and I like turni
 
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com?user=89Abdullah21&background=08080A&border=2A2A2F&ring=FF3B1D&fire=FF3B1D&currStreakLabel=FF6A3D&currStreakNum=F3F1EA&sideNums=F3F1EA&sideLabels=B9B7AE&dates=807F78&stroke=2A2A2F" alt="GitHub contribution streak" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=89Abdullah21&layout=compact&langs_count=6&hide=jupyter%20notebook&bg_color=08080A&border_color=2A2A2F&title_color=FF3B1D&text_color=F3F1EA" alt="Most used languages" />
+  <img height="170" src="./assets/top-langs.svg" alt="Most used languages" />
 </p>
 
 ## 📫 Let's work together
